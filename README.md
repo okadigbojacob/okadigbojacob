@@ -17,7 +17,7 @@ Electrical Engineering graduate of the University of Nigeria, Nsukka (UNN), with
 
 [**Electrical Engineering Simulations**](https://github.com/okadigbojacob/electrical-engineering-simulations)
 
-A collection of computational demonstration models using defined illustrative engineering inputs.
+Computational electrical engineering projects covering transformer performance, short-circuit analysis and distribution feeder modelling.
 
 | Project | Language | Example calculated result |
 |---|---|---|
@@ -25,7 +25,7 @@ A collection of computational demonstration models using defined illustrative en
 | Three-phase fault analysis | C++ | 4.619 kA symmetrical RMS fault current |
 | Feeder voltage drop and power losses | Python | 1.594% voltage drop and 1,200 W loss at 100 A |
 
-The repository includes source code, mathematical assumptions, reference results and automated test cases. These are computational demonstrations rather than measured industrial equipment results.
+The repository includes source code, analytical reference calculations, simulation datasets and automated test cases. Results are calculated for defined model inputs.
 
 ## Professional background
 
@@ -35,9 +35,9 @@ The repository includes source code, mathematical assumptions, reference results
 
 **Education:** B.Eng. Electrical Engineering — University of Nigeria, Nsukka.
 
-## Portfolio & source code
+## Portfolio & professional links
 
 - [Engineering Project Portfolio — PDF](https://drive.google.com/file/d/10PyEAByxCzW850-u8awZEPhslYUn_F9J/view?usp=drivesdk)
 - [Electrical Engineering Simulations — GitHub](https://github.com/okadigbojacob/electrical-engineering-simulations)
 
-Interested in electrical engineering, computational modelling, engineering software and technical problem-solving opportunities.
+Open to opportunities in electrical engineering, computational modelling, engineering software and technical problem-solving.
