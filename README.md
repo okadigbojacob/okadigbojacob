@@ -17,7 +17,7 @@ Electrical Engineering graduate of the University of Nigeria, Nsukka (UNN), with
 
 [**Electrical Engineering Simulations**](https://github.com/okadigbojacob/electrical-engineering-simulations)
 
-A collection of computational demonstration models developed with AI assistance using defined illustrative engineering inputs.
+A collection of computational demonstration models using defined illustrative engineering inputs.
 
 | Project | Language | Example calculated result |
 |---|---|---|
